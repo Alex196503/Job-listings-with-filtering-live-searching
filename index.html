@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job filterings web page</title>
+    <meta name="description" content="Page with some jobs that can be filtered">
+    <link rel="shortcut icon" href="images/favicon-32x32.png" type="image/x-icon">
+    <link rel="stylesheet" href="mystyles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=League+Spartan:wght@100..900&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <script type="module" src="/script.js"></script>
+</head>
+<body>
+    <header class="header">
+    </header>
+    <div class="search-mt3">
+    <form class="search-container">
+        <label for="text">Filter</label>
+        <input type="text" name="text" id="text" value="" placeholder="Search by role, skills, etc">
+        <section class="container-lists hidden">
+        </section>
+        <section class="container-btn">
+        <button type="submit" >Search</button>
+        <button type="reset" class="btn-reset">Clear</button>
+    </section>
+    </form>
+    </div>
+    <main class="container">
+        <section class="box bordered-left" data-id="1">
+            <div class="container-fluid">
+                <div class="container-mt3">
+                    <img src="images/photosnap.svg" alt="Image with photosnap company">
+                    <section class="section-fluid">
+                        <section class="row">
+                            <h3 class="h3">Photosnap</h3>
+                            <span class="span">New!</span>
+                            <span class="span black">Featured</span>
+                        </section>
+                        <section class="row">
+                            <h3 class="lead">Senior Frontend Developer</h3>
+                        </section>
+                        <section class="row big-gap">
+                            <p class="text-secondary">1d ago</p>
+                            <p class="text-secondary">Full Time</p>
+                            <p class="text-secondary">USA only</p>
+                        </section>
+                    </section>
+                </div>
+                <ul class="container-mt4">
+                   <li class="list-item">Frontend</li>
+                   <li class="list-item">Senior</li>
+                   <li class="list-item">HTML</li>
+                   <li class="list-item">CSS</li>
+                   <li class="list-item">JavaScript</li>
+                </ul>
+            </div>
+        </section>
+         <section class="box bordered-left" data-id="2">
+            <div class="container-fluid">
+                <div class="container-mt3">
+                    <img src="images/manage.svg" alt="Image with the manage company">
+                    <section class="section-fluid">
+                        <section class="row">
+                            <h3 class="h3">Manage</h3>
+                            <span class="span">New!</span>
+                            <span class="span black">Featured</span>
+                        </section>
+                        <section class="row">
+                            <h3 class="lead">Fullstack Developer</h3>
+                        </section>
+                        <section class="row big-gap">
+                            <p class="text-secondary">1d ago</p>
+                            <p class="text-secondary">Part Time </p>
+                            <p class="text-secondary">Remote</p>
+                        </section>
+                    </section>
+                </div>
+               <ul class="container-mt4">
+                <li class="list-item">Fullstack</li>
+                <li class="list-item">Midweight</li>
+                <li class="list-item">Python</li>
+                <li class="list-item">React</li>
+               </ul>
+            </div>
+        </section>
+        <section class="box bordered-left" data-id="3" aria-live="polite"></section>
+        <section class="box bordered-left" data-id="4" aria-live="polite"></section>
+        <section class="box bordered-left" data-id="5" aria-live="polite"></section>
+        <section class="box bordered-left" data-id="6" aria-live="polite"></section>
+        <section class="box bordered-left" data-id="7" aria-live="polite"></section>
+        <section class="box bordered-left" data-id="8" aria-live="polite"></section>
+        <section class="box bordered-left" data-id="9" aria-live="polite"></section>
+        <section class="box bordered-left" data-id="10" aria-live="polite"></section>
+    </main>
+</body>
+</html>
